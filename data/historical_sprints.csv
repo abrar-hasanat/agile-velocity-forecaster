@@ -1,0 +1,325 @@
+ticket_id,sprint_id,sprint_name,story_points_committed,story_points_completed,issue_type,cycle_time_days,assignee,status,priority,epic_name,story_points_added_mid_sprint
+AVF-1000,SPR-01,Sprint 1,1,1,Story,3.28,Finn Walker,Done,P3,Customer Onboarding,0
+AVF-1001,SPR-01,Sprint 1,2,2,Tech Debt,6.26,Ian Moore (PM),Done,P2,Billing Modernization,0
+AVF-1002,SPR-01,Sprint 1,1,1,Story,4.44,Harper Lee (Design),Done,P2,Platform Reliability,0
+AVF-1003,SPR-01,Sprint 1,1,1,Story,5.93,Chloe Martin,Done,P2,Mobile Foundations,0
+AVF-1004,SPR-01,Sprint 1,1,0,Bug,3.96,Ian Moore (PM),In Progress,P3,Billing Modernization,0
+AVF-1005,SPR-01,Sprint 1,1,1,Story,3.37,Finn Walker,Done,P1,Customer Onboarding,0
+AVF-1006,SPR-01,Sprint 1,3,3,Story,4.39,Chloe Martin,Done,P2,Developer Experience,0
+AVF-1007,SPR-01,Sprint 1,1,1,Story,5.96,Diego Patel,Done,P2,Analytics Workspace,0
+AVF-1008,SPR-01,Sprint 1,1,1,Spike,4.25,Elena Rossi,Done,P1,Mobile Foundations,0
+AVF-1009,SPR-01,Sprint 1,1,0,Story,4.4,Diego Patel,In Progress,P3,Developer Experience,0
+AVF-1010,SPR-01,Sprint 1,1,1,Story,3.44,Finn Walker,Done,P0,Developer Experience,0
+AVF-1011,SPR-01,Sprint 1,1,1,Bug,2.49,Ava Chen,Done,P3,Analytics Workspace,0
+AVF-1012,SPR-01,Sprint 1,1,1,Story,6.44,Diego Patel,Done,P3,Platform Reliability,0
+AVF-1013,SPR-01,Sprint 1,1,1,Bug,1.88,Harper Lee (Design),Done,P2,Billing Modernization,0
+AVF-1014,SPR-01,Sprint 1,1,1,Bug,4.55,Ben Ortiz,Done,P2,Customer Onboarding,0
+AVF-1015,SPR-01,Sprint 1,1,1,Bug,1.97,Diego Patel,Done,P2,Mobile Foundations,0
+AVF-1016,SPR-01,Sprint 1,2,2,Bug,4.21,Finn Walker,Done,P2,Customer Onboarding,0
+AVF-1017,SPR-01,Sprint 1,1,1,Tech Debt,5.17,Ian Moore (PM),Done,P3,Mobile Foundations,0
+AVF-1018,SPR-01,Sprint 1,1,1,Story,3.98,Grace Kim (QA),Done,P1,Analytics Workspace,0
+AVF-1019,SPR-01,Sprint 1,3,3,Spike,2.57,Ian Moore (PM),Done,P1,Analytics Workspace,0
+AVF-1020,SPR-01,Sprint 1,1,1,Bug,1.89,Grace Kim (QA),Done,P2,Customer Onboarding,0
+AVF-1021,SPR-01,Sprint 1,1,1,Story,3.72,Elena Rossi,Done,P1,Mobile Foundations,0
+AVF-1022,SPR-01,Sprint 1,1,1,Story,4.86,Elena Rossi,Done,P2,Developer Experience,0
+AVF-1023,SPR-01,Sprint 1,3,3,Story,3.2,Harper Lee (Design),Done,P1,Developer Experience,0
+AVF-1024,SPR-01,Sprint 1,3,1,Story,5.27,Diego Patel,Blocked,P3,Analytics Workspace,0
+AVF-1025,SPR-01,Sprint 1,1,1,Story,5.14,Ben Ortiz,Done,P1,Mobile Foundations,0
+AVF-1026,SPR-01,Sprint 1,4,4,Story,5.52,Ben Ortiz,Done,P2,Customer Onboarding,0
+AVF-1027,SPR-02,Sprint 2,0,0,Tech Debt,5.74,Elena Rossi,In Progress,P1,Mobile Foundations,0
+AVF-1028,SPR-02,Sprint 2,3,3,Tech Debt,5.75,Finn Walker,Done,P1,Mobile Foundations,0
+AVF-1029,SPR-02,Sprint 2,2,0,Story,5.14,Grace Kim (QA),In Progress,P1,Platform Reliability,0
+AVF-1030,SPR-02,Sprint 2,3,3,Story,4.29,Ben Ortiz,Done,P2,Customer Onboarding,0
+AVF-1031,SPR-02,Sprint 2,1,1,Story,4.2,Ava Chen,Done,P2,Developer Experience,0
+AVF-1032,SPR-02,Sprint 2,2,2,Tech Debt,5.37,Ava Chen,Done,P3,Analytics Workspace,0
+AVF-1033,SPR-02,Sprint 2,1,1,Story,3.76,Ian Moore (PM),Done,P3,Billing Modernization,0
+AVF-1034,SPR-02,Sprint 2,1,1,Tech Debt,8.2,Ben Ortiz,Done,P2,Platform Reliability,0
+AVF-1035,SPR-02,Sprint 2,2,2,Story,4.4,Harper Lee (Design),Done,P2,Analytics Workspace,0
+AVF-1036,SPR-02,Sprint 2,1,1,Story,3.74,Ben Ortiz,Done,P2,Developer Experience,0
+AVF-1037,SPR-02,Sprint 2,1,1,Story,5.94,Diego Patel,Done,P3,Mobile Foundations,0
+AVF-1038,SPR-02,Sprint 2,3,0,Story,4.78,Ava Chen,In Progress,P1,Analytics Workspace,0
+AVF-1039,SPR-02,Sprint 2,2,2,Bug,2.32,Chloe Martin,Done,P3,Billing Modernization,0
+AVF-1040,SPR-02,Sprint 2,1,1,Bug,4.43,Finn Walker,Done,P1,Developer Experience,0
+AVF-1041,SPR-02,Sprint 2,2,2,Story,6.69,Grace Kim (QA),Done,P2,Mobile Foundations,0
+AVF-1042,SPR-02,Sprint 2,1,1,Story,6.58,Ava Chen,Done,P1,Billing Modernization,0
+AVF-1043,SPR-02,Sprint 2,3,3,Tech Debt,4.56,Ben Ortiz,Done,P2,Platform Reliability,0
+AVF-1044,SPR-02,Sprint 2,2,2,Story,4.57,Elena Rossi,Done,P2,Customer Onboarding,0
+AVF-1045,SPR-02,Sprint 2,2,2,Bug,4.61,Ben Ortiz,Done,P3,Platform Reliability,0
+AVF-1046,SPR-02,Sprint 2,1,0,Bug,2.98,Finn Walker,In Progress,P2,Customer Onboarding,0
+AVF-1047,SPR-02,Sprint 2,1,1,Spike,6.01,Finn Walker,Done,P3,Billing Modernization,0
+AVF-1048,SPR-02,Sprint 2,1,1,Story,4.56,Diego Patel,Done,P3,Mobile Foundations,0
+AVF-1049,SPR-02,Sprint 2,1,1,Story,5.05,Ian Moore (PM),Done,P2,Billing Modernization,0
+AVF-1050,SPR-02,Sprint 2,4,0,Tech Debt,5.05,Ben Ortiz,In Progress,P1,Analytics Workspace,0
+AVF-1051,SPR-02,Sprint 2,1,1,Story,3.32,Ben Ortiz,Done,P2,Billing Modernization,0
+AVF-1052,SPR-02,Sprint 2,4,4,Story,4.23,Finn Walker,Done,P1,Mobile Foundations,0
+AVF-1053,SPR-02,Sprint 2,1,1,Story,5.17,Finn Walker,Done,P1,Developer Experience,0
+AVF-1054,SPR-02,Sprint 2,1,1,Tech Debt,5.58,Ava Chen,Done,P1,Mobile Foundations,0
+AVF-1055,SPR-03,Sprint 3,1,1,Story,3.81,Diego Patel,Done,P2,Mobile Foundations,0
+AVF-1056,SPR-03,Sprint 3,1,1,Bug,1.68,Grace Kim (QA),Done,P1,Billing Modernization,0
+AVF-1057,SPR-03,Sprint 3,1,1,Story,4.23,Finn Walker,Done,P2,Mobile Foundations,0
+AVF-1058,SPR-03,Sprint 3,2,2,Story,4.25,Diego Patel,Done,P3,Customer Onboarding,0
+AVF-1059,SPR-03,Sprint 3,2,2,Story,3.98,Harper Lee (Design),Done,P0,Mobile Foundations,0
+AVF-1060,SPR-03,Sprint 3,1,1,Tech Debt,4.86,Elena Rossi,Done,P2,Analytics Workspace,0
+AVF-1061,SPR-03,Sprint 3,1,1,Story,3.74,Grace Kim (QA),Done,P2,Platform Reliability,0
+AVF-1062,SPR-03,Sprint 3,1,1,Story,5.31,Elena Rossi,Done,P2,Platform Reliability,0
+AVF-1063,SPR-03,Sprint 3,2,2,Story,4.3,Chloe Martin,Done,P1,Mobile Foundations,0
+AVF-1064,SPR-03,Sprint 3,2,2,Spike,6.05,Elena Rossi,Done,P3,Billing Modernization,0
+AVF-1065,SPR-03,Sprint 3,1,1,Story,6.23,Grace Kim (QA),Done,P2,Mobile Foundations,0
+AVF-1066,SPR-03,Sprint 3,4,1,Tech Debt,6.84,Diego Patel,In Progress,P1,Analytics Workspace,0
+AVF-1067,SPR-03,Sprint 3,2,2,Tech Debt,5.19,Diego Patel,Done,P2,Customer Onboarding,0
+AVF-1068,SPR-03,Sprint 3,2,2,Story,5.75,Ava Chen,Done,P3,Mobile Foundations,0
+AVF-1069,SPR-03,Sprint 3,2,0,Story,5.04,Finn Walker,In Progress,P3,Developer Experience,0
+AVF-1070,SPR-03,Sprint 3,1,1,Story,3.8,Finn Walker,Done,P3,Platform Reliability,0
+AVF-1071,SPR-03,Sprint 3,2,2,Tech Debt,5.06,Ava Chen,Done,P2,Platform Reliability,0
+AVF-1072,SPR-03,Sprint 3,1,1,Story,4.7,Ian Moore (PM),Done,P2,Analytics Workspace,0
+AVF-1073,SPR-03,Sprint 3,1,1,Story,3.71,Diego Patel,Done,P2,Mobile Foundations,0
+AVF-1074,SPR-03,Sprint 3,1,1,Spike,3.4,Diego Patel,Done,P1,Analytics Workspace,0
+AVF-1075,SPR-03,Sprint 3,1,1,Story,5.95,Diego Patel,Done,P3,Mobile Foundations,0
+AVF-1076,SPR-03,Sprint 3,1,1,Bug,2.88,Elena Rossi,Done,P3,Analytics Workspace,0
+AVF-1077,SPR-03,Sprint 3,1,1,Story,3.68,Harper Lee (Design),Done,P2,Platform Reliability,0
+AVF-1078,SPR-03,Sprint 3,1,1,Story,5.11,Harper Lee (Design),Done,P2,Billing Modernization,0
+AVF-1079,SPR-03,Sprint 3,1,1,Story,3.08,Grace Kim (QA),Done,P3,Analytics Workspace,0
+AVF-1080,SPR-03,Sprint 3,6,6,Story,4.3,Ava Chen,Done,P3,Customer Onboarding,0
+AVF-1081,SPR-04,Sprint 4,2,0,Story,5.22,Ben Ortiz,Blocked,P1,Platform Reliability,0
+AVF-1082,SPR-04,Sprint 4,1,1,Tech Debt,6.71,Harper Lee (Design),Done,P3,Mobile Foundations,0
+AVF-1083,SPR-04,Sprint 4,2,2,Bug,5.62,Chloe Martin,Done,P1,Billing Modernization,0
+AVF-1084,SPR-04,Sprint 4,1,1,Story,4.58,Chloe Martin,Done,P3,Billing Modernization,0
+AVF-1085,SPR-04,Sprint 4,1,1,Story,5.04,Diego Patel,Done,P2,Mobile Foundations,0
+AVF-1086,SPR-04,Sprint 4,3,3,Bug,2.11,Chloe Martin,Done,P1,Customer Onboarding,0
+AVF-1087,SPR-04,Sprint 4,2,2,Bug,3.56,Ben Ortiz,Done,P2,Mobile Foundations,0
+AVF-1088,SPR-04,Sprint 4,1,1,Spike,2.21,Grace Kim (QA),Done,P2,Customer Onboarding,0
+AVF-1089,SPR-04,Sprint 4,2,2,Story,4.55,Elena Rossi,Done,P1,Developer Experience,0
+AVF-1090,SPR-04,Sprint 4,1,1,Story,5.77,Elena Rossi,Done,P2,Analytics Workspace,0
+AVF-1091,SPR-04,Sprint 4,1,1,Story,3.73,Grace Kim (QA),Done,P2,Platform Reliability,0
+AVF-1092,SPR-04,Sprint 4,2,2,Spike,5.44,Harper Lee (Design),Done,P3,Billing Modernization,0
+AVF-1093,SPR-04,Sprint 4,2,2,Bug,1.2,Elena Rossi,Done,P1,Billing Modernization,0
+AVF-1094,SPR-04,Sprint 4,2,2,Story,4.2,Finn Walker,Done,P1,Customer Onboarding,0
+AVF-1095,SPR-04,Sprint 4,1,1,Story,3.93,Ben Ortiz,Done,P2,Billing Modernization,0
+AVF-1096,SPR-04,Sprint 4,2,2,Story,5.68,Elena Rossi,Done,P2,Platform Reliability,0
+AVF-1097,SPR-04,Sprint 4,3,3,Story,3.54,Finn Walker,Done,P2,Billing Modernization,0
+AVF-1098,SPR-04,Sprint 4,1,1,Story,3.99,Harper Lee (Design),Done,P1,Developer Experience,0
+AVF-1099,SPR-04,Sprint 4,1,0,Story,2.94,Diego Patel,In Progress,P2,Platform Reliability,0
+AVF-1100,SPR-04,Sprint 4,1,1,Story,5.17,Ava Chen,Done,P2,Platform Reliability,0
+AVF-1101,SPR-04,Sprint 4,3,3,Story,4.8,Chloe Martin,Done,P2,Customer Onboarding,0
+AVF-1102,SPR-04,Sprint 4,1,1,Story,1.98,Grace Kim (QA),Done,P2,Mobile Foundations,0
+AVF-1103,SPR-04,Sprint 4,2,2,Story,3.81,Elena Rossi,Done,P1,Billing Modernization,0
+AVF-1104,SPR-04,Sprint 4,1,1,Story,6.15,Ava Chen,Done,P2,Billing Modernization,0
+AVF-1105,SPR-04,Sprint 4,1,1,Story,4.51,Diego Patel,Done,P2,Billing Modernization,0
+AVF-1106,SPR-04,Sprint 4,2,2,Bug,2.1,Elena Rossi,Done,P1,Analytics Workspace,0
+AVF-1107,SPR-04,Sprint 4,1,1,Bug,4.38,Finn Walker,Done,P3,Mobile Foundations,0
+AVF-1108,SPR-05,Sprint 5,1,0,Story,5.64,Finn Walker,Blocked,P3,Mobile Foundations,0
+AVF-1109,SPR-05,Sprint 5,2,2,Bug,2.18,Diego Patel,Done,P2,Analytics Workspace,0
+AVF-1110,SPR-05,Sprint 5,7,0,Story,4.04,Chloe Martin,In Progress,P2,Analytics Workspace,5
+AVF-1111,SPR-05,Sprint 5,1,1,Story,3.18,Grace Kim (QA),Done,P2,Customer Onboarding,0
+AVF-1112,SPR-05,Sprint 5,1,1,Story,3.66,Grace Kim (QA),Done,P2,Billing Modernization,0
+AVF-1113,SPR-05,Sprint 5,2,2,Story,5.34,Grace Kim (QA),Done,P3,Customer Onboarding,0
+AVF-1114,SPR-05,Sprint 5,3,0,Story,5.32,Diego Patel,In Progress,P1,Customer Onboarding,0
+AVF-1115,SPR-05,Sprint 5,3,0,Story,5.72,Harper Lee (Design),In Progress,P2,Developer Experience,0
+AVF-1116,SPR-05,Sprint 5,3,3,Story,4.55,Finn Walker,Done,P2,Platform Reliability,0
+AVF-1117,SPR-05,Sprint 5,8,3,Story,3.47,Ava Chen,In Progress,P2,Analytics Workspace,5
+AVF-1118,SPR-05,Sprint 5,3,0,Story,3.22,Chloe Martin,In Progress,P2,Customer Onboarding,0
+AVF-1119,SPR-05,Sprint 5,1,1,Story,3.2,Ava Chen,Done,P2,Platform Reliability,0
+AVF-1120,SPR-05,Sprint 5,4,1,Story,4.14,Elena Rossi,In Progress,P1,Mobile Foundations,3
+AVF-1121,SPR-05,Sprint 5,1,1,Story,4.72,Ben Ortiz,Done,P2,Developer Experience,0
+AVF-1122,SPR-05,Sprint 5,1,1,Story,6.21,Finn Walker,Done,P1,Customer Onboarding,0
+AVF-1123,SPR-05,Sprint 5,3,3,Story,4.4,Ian Moore (PM),Done,P3,Analytics Workspace,0
+AVF-1124,SPR-05,Sprint 5,1,1,Story,4.02,Harper Lee (Design),Done,P1,Mobile Foundations,0
+AVF-1125,SPR-05,Sprint 5,1,0,Story,6.46,Ava Chen,In Progress,P1,Analytics Workspace,0
+AVF-1126,SPR-05,Sprint 5,7,0,Story,2.38,Finn Walker,In Progress,P1,Developer Experience,5
+AVF-1127,SPR-05,Sprint 5,1,0,Bug,3.19,Diego Patel,In Progress,P1,Billing Modernization,0
+AVF-1128,SPR-05,Sprint 5,2,2,Story,4.92,Ben Ortiz,Done,P2,Mobile Foundations,0
+AVF-1129,SPR-05,Sprint 5,1,1,Story,6.06,Grace Kim (QA),Done,P3,Analytics Workspace,0
+AVF-1130,SPR-05,Sprint 5,2,2,Story,5.89,Elena Rossi,Done,P3,Mobile Foundations,0
+AVF-1131,SPR-05,Sprint 5,3,3,Story,4.18,Chloe Martin,Done,P1,Developer Experience,0
+AVF-1132,SPR-05,Sprint 5,2,2,Story,6.29,Ava Chen,Done,P2,Billing Modernization,0
+AVF-1133,SPR-05,Sprint 5,2,0,Story,4.76,Finn Walker,In Progress,P2,Customer Onboarding,0
+AVF-1134,SPR-05,Sprint 5,3,3,Tech Debt,5.95,Elena Rossi,Done,P1,Analytics Workspace,0
+AVF-1135,SPR-05,Sprint 5,1,1,Story,6.73,Finn Walker,Done,P1,Billing Modernization,0
+AVF-1136,SPR-06,Sprint 6,1,1,Bug,3.81,Ian Moore (PM),Done,P1,Platform Reliability,0
+AVF-1137,SPR-06,Sprint 6,6,1,Bug,3.78,Finn Walker,In Progress,P1,Customer Onboarding,5
+AVF-1138,SPR-06,Sprint 6,4,4,Tech Debt,5.02,Ian Moore (PM),Done,P0,Mobile Foundations,0
+AVF-1139,SPR-06,Sprint 6,6,1,Tech Debt,4.19,Ben Ortiz,In Progress,P1,Platform Reliability,5
+AVF-1140,SPR-06,Sprint 6,2,0,Tech Debt,5.3,Harper Lee (Design),In Progress,P2,Mobile Foundations,0
+AVF-1141,SPR-06,Sprint 6,5,0,Story,5.57,Elena Rossi,In Progress,P2,Mobile Foundations,3
+AVF-1142,SPR-06,Sprint 6,6,1,Tech Debt,4.13,Chloe Martin,In Progress,P3,Mobile Foundations,5
+AVF-1143,SPR-06,Sprint 6,1,1,Bug,2.4,Finn Walker,Done,P2,Developer Experience,0
+AVF-1144,SPR-06,Sprint 6,1,0,Story,3.67,Diego Patel,In Progress,P2,Mobile Foundations,0
+AVF-1145,SPR-06,Sprint 6,1,0,Bug,3.96,Grace Kim (QA),In Progress,P1,Analytics Workspace,0
+AVF-1146,SPR-06,Sprint 6,2,2,Story,5.34,Diego Patel,Done,P1,Developer Experience,0
+AVF-1147,SPR-06,Sprint 6,4,1,Bug,3.39,Finn Walker,In Progress,P2,Platform Reliability,0
+AVF-1148,SPR-06,Sprint 6,4,4,Tech Debt,5.09,Harper Lee (Design),Done,P2,Billing Modernization,0
+AVF-1149,SPR-06,Sprint 6,2,2,Story,1.62,Ben Ortiz,Done,P2,Developer Experience,0
+AVF-1150,SPR-06,Sprint 6,6,6,Story,3.61,Elena Rossi,Done,P1,Billing Modernization,0
+AVF-1151,SPR-06,Sprint 6,2,2,Story,4.65,Chloe Martin,Done,P2,Billing Modernization,0
+AVF-1152,SPR-06,Sprint 6,1,1,Tech Debt,4.36,Elena Rossi,Done,P1,Mobile Foundations,0
+AVF-1153,SPR-06,Sprint 6,1,1,Story,4.41,Finn Walker,Done,P2,Mobile Foundations,0
+AVF-1154,SPR-06,Sprint 6,1,1,Story,2.27,Ian Moore (PM),Done,P2,Billing Modernization,0
+AVF-1155,SPR-06,Sprint 6,4,4,Spike,2.91,Ben Ortiz,Done,P2,Analytics Workspace,0
+AVF-1156,SPR-06,Sprint 6,2,2,Story,5.49,Ian Moore (PM),Done,P2,Platform Reliability,0
+AVF-1157,SPR-06,Sprint 6,4,0,Bug,2.85,Ava Chen,In Progress,P3,Platform Reliability,0
+AVF-1158,SPR-06,Sprint 6,2,0,Story,5.14,Ben Ortiz,In Progress,P1,Customer Onboarding,0
+AVF-1159,SPR-06,Sprint 6,1,1,Bug,3.58,Ben Ortiz,Done,P1,Billing Modernization,0
+AVF-1160,SPR-06,Sprint 6,1,0,Tech Debt,7.81,Chloe Martin,In Progress,P2,Analytics Workspace,0
+AVF-1161,SPR-06,Sprint 6,3,0,Story,3.21,Ava Chen,In Progress,P2,Developer Experience,0
+AVF-1162,SPR-07,Sprint 7,2,0,Story,3.43,Ben Ortiz,Blocked,P2,Analytics Workspace,0
+AVF-1163,SPR-07,Sprint 7,1,1,Story,3.28,Ben Ortiz,Done,P1,Developer Experience,0
+AVF-1164,SPR-07,Sprint 7,2,2,Story,5.21,Ava Chen,Done,P2,Customer Onboarding,0
+AVF-1165,SPR-07,Sprint 7,2,0,Tech Debt,5.31,Finn Walker,In Progress,P2,Platform Reliability,0
+AVF-1166,SPR-07,Sprint 7,1,1,Tech Debt,6.77,Ben Ortiz,Done,P3,Customer Onboarding,0
+AVF-1167,SPR-07,Sprint 7,2,2,Story,3.61,Ian Moore (PM),Done,P3,Developer Experience,0
+AVF-1168,SPR-07,Sprint 7,2,2,Bug,2.64,Ava Chen,Done,P2,Developer Experience,0
+AVF-1169,SPR-07,Sprint 7,1,0,Story,3.1,Chloe Martin,In Progress,P3,Billing Modernization,0
+AVF-1170,SPR-07,Sprint 7,7,3,Bug,1.53,Diego Patel,In Progress,P2,Billing Modernization,0
+AVF-1171,SPR-07,Sprint 7,1,1,Story,5.28,Finn Walker,Done,P2,Billing Modernization,0
+AVF-1172,SPR-07,Sprint 7,7,2,Spike,1.29,Grace Kim (QA),In Progress,P1,Customer Onboarding,5
+AVF-1173,SPR-07,Sprint 7,1,1,Story,4.77,Ben Ortiz,Done,P2,Customer Onboarding,0
+AVF-1174,SPR-07,Sprint 7,1,1,Bug,3.55,Ava Chen,Done,P0,Billing Modernization,0
+AVF-1175,SPR-07,Sprint 7,1,1,Story,4.4,Ben Ortiz,Done,P2,Mobile Foundations,0
+AVF-1176,SPR-07,Sprint 7,2,2,Story,4.65,Ben Ortiz,Done,P2,Platform Reliability,0
+AVF-1177,SPR-07,Sprint 7,5,0,Story,4.19,Ben Ortiz,In Progress,P2,Platform Reliability,3
+AVF-1178,SPR-07,Sprint 7,1,0,Tech Debt,6.13,Finn Walker,In Progress,P2,Billing Modernization,0
+AVF-1179,SPR-07,Sprint 7,2,2,Bug,2.46,Chloe Martin,Done,P2,Billing Modernization,0
+AVF-1180,SPR-07,Sprint 7,2,2,Story,5.76,Finn Walker,Done,P2,Platform Reliability,0
+AVF-1181,SPR-07,Sprint 7,9,4,Tech Debt,4.96,Ben Ortiz,In Progress,P2,Analytics Workspace,5
+AVF-1182,SPR-07,Sprint 7,2,2,Story,5.09,Ian Moore (PM),Done,P3,Customer Onboarding,0
+AVF-1183,SPR-07,Sprint 7,1,1,Spike,3.83,Finn Walker,Done,P2,Platform Reliability,0
+AVF-1184,SPR-07,Sprint 7,2,2,Story,5.08,Ben Ortiz,Done,P0,Billing Modernization,0
+AVF-1185,SPR-07,Sprint 7,2,0,Bug,2.35,Ava Chen,In Progress,P3,Analytics Workspace,0
+AVF-1186,SPR-07,Sprint 7,9,0,Story,3.37,Ava Chen,In Progress,P2,Billing Modernization,5
+AVF-1187,SPR-07,Sprint 7,1,0,Tech Debt,5.73,Chloe Martin,In Progress,P1,Developer Experience,0
+AVF-1188,SPR-07,Sprint 7,3,3,Bug,2.53,Harper Lee (Design),Done,P2,Mobile Foundations,0
+AVF-1189,SPR-08,Sprint 8,2,2,Bug,4.23,Diego Patel,Done,P1,Analytics Workspace,0
+AVF-1190,SPR-08,Sprint 8,1,1,Story,2.78,Grace Kim (QA),Done,P3,Customer Onboarding,0
+AVF-1191,SPR-08,Sprint 8,1,1,Story,4.08,Ava Chen,Done,P2,Analytics Workspace,0
+AVF-1192,SPR-08,Sprint 8,1,1,Story,3.65,Ian Moore (PM),Done,P2,Billing Modernization,0
+AVF-1193,SPR-08,Sprint 8,2,2,Story,4.29,Harper Lee (Design),Done,P2,Platform Reliability,0
+AVF-1194,SPR-08,Sprint 8,1,1,Story,4.85,Elena Rossi,Done,P1,Platform Reliability,0
+AVF-1195,SPR-08,Sprint 8,1,1,Story,3.07,Chloe Martin,Done,P2,Developer Experience,0
+AVF-1196,SPR-08,Sprint 8,3,3,Story,3.66,Ben Ortiz,Done,P3,Mobile Foundations,0
+AVF-1197,SPR-08,Sprint 8,2,2,Bug,2.64,Chloe Martin,Done,P1,Platform Reliability,0
+AVF-1198,SPR-08,Sprint 8,2,2,Bug,3.08,Elena Rossi,Done,P2,Mobile Foundations,0
+AVF-1199,SPR-08,Sprint 8,2,2,Story,4.78,Grace Kim (QA),Done,P3,Analytics Workspace,0
+AVF-1200,SPR-08,Sprint 8,1,0,Story,4.04,Chloe Martin,In Progress,P2,Developer Experience,0
+AVF-1201,SPR-08,Sprint 8,2,2,Story,4.17,Elena Rossi,Done,P3,Customer Onboarding,0
+AVF-1202,SPR-08,Sprint 8,1,1,Story,6.94,Ian Moore (PM),Done,P2,Platform Reliability,0
+AVF-1203,SPR-08,Sprint 8,1,1,Tech Debt,5.13,Grace Kim (QA),Done,P3,Platform Reliability,0
+AVF-1204,SPR-08,Sprint 8,2,2,Story,4.31,Chloe Martin,Done,P0,Mobile Foundations,0
+AVF-1205,SPR-08,Sprint 8,1,1,Story,7.68,Finn Walker,Done,P2,Platform Reliability,0
+AVF-1206,SPR-08,Sprint 8,1,1,Tech Debt,5.28,Elena Rossi,Done,P3,Platform Reliability,0
+AVF-1207,SPR-08,Sprint 8,2,2,Tech Debt,8.3,Elena Rossi,Done,P1,Billing Modernization,0
+AVF-1208,SPR-08,Sprint 8,1,0,Spike,6.35,Grace Kim (QA),In Progress,P3,Mobile Foundations,0
+AVF-1209,SPR-08,Sprint 8,1,1,Story,5.17,Ava Chen,Done,P2,Customer Onboarding,0
+AVF-1210,SPR-08,Sprint 8,2,0,Story,4.73,Finn Walker,In Progress,P2,Customer Onboarding,0
+AVF-1211,SPR-08,Sprint 8,2,2,Story,5.32,Grace Kim (QA),Done,P1,Mobile Foundations,0
+AVF-1212,SPR-08,Sprint 8,2,2,Bug,4.74,Grace Kim (QA),Done,P3,Developer Experience,0
+AVF-1213,SPR-08,Sprint 8,3,3,Story,3.62,Harper Lee (Design),Done,P3,Customer Onboarding,0
+AVF-1214,SPR-08,Sprint 8,3,3,Story,2.85,Chloe Martin,Done,P2,Developer Experience,0
+AVF-1215,SPR-08,Sprint 8,2,2,Story,3.59,Grace Kim (QA),Done,P3,Analytics Workspace,0
+AVF-1216,SPR-08,Sprint 8,4,4,Story,3.76,Elena Rossi,Done,P3,Mobile Foundations,0
+AVF-1217,SPR-09,Sprint 9,1,1,Story,5.6,Diego Patel,Done,P3,Analytics Workspace,0
+AVF-1218,SPR-09,Sprint 9,1,1,Story,5.87,Grace Kim (QA),Done,P2,Platform Reliability,0
+AVF-1219,SPR-09,Sprint 9,2,2,Story,5.17,Elena Rossi,Done,P3,Analytics Workspace,0
+AVF-1220,SPR-09,Sprint 9,1,1,Story,4.19,Chloe Martin,Done,P1,Mobile Foundations,0
+AVF-1221,SPR-09,Sprint 9,2,2,Tech Debt,5.54,Ben Ortiz,Done,P3,Customer Onboarding,0
+AVF-1222,SPR-09,Sprint 9,1,1,Story,4.33,Chloe Martin,Done,P1,Customer Onboarding,0
+AVF-1223,SPR-09,Sprint 9,2,0,Tech Debt,6.51,Diego Patel,In Progress,P2,Analytics Workspace,0
+AVF-1224,SPR-09,Sprint 9,2,2,Story,5.42,Harper Lee (Design),Done,P3,Platform Reliability,0
+AVF-1225,SPR-09,Sprint 9,4,4,Tech Debt,4.11,Diego Patel,Done,P1,Customer Onboarding,0
+AVF-1226,SPR-09,Sprint 9,2,0,Story,3.15,Finn Walker,In Progress,P2,Analytics Workspace,0
+AVF-1227,SPR-09,Sprint 9,2,2,Story,5.04,Elena Rossi,Done,P2,Customer Onboarding,0
+AVF-1228,SPR-09,Sprint 9,4,4,Story,3.4,Ian Moore (PM),Done,P2,Mobile Foundations,0
+AVF-1229,SPR-09,Sprint 9,4,4,Tech Debt,5.27,Chloe Martin,Done,P1,Platform Reliability,0
+AVF-1230,SPR-09,Sprint 9,4,1,Tech Debt,5.24,Ben Ortiz,Blocked,P0,Analytics Workspace,0
+AVF-1231,SPR-09,Sprint 9,2,2,Story,4.2,Ava Chen,Done,P2,Developer Experience,0
+AVF-1232,SPR-09,Sprint 9,4,4,Story,4.86,Elena Rossi,Done,P0,Billing Modernization,0
+AVF-1233,SPR-09,Sprint 9,1,1,Bug,2.98,Elena Rossi,Done,P2,Mobile Foundations,0
+AVF-1234,SPR-09,Sprint 9,1,0,Story,2.5,Chloe Martin,In Progress,P2,Platform Reliability,0
+AVF-1235,SPR-09,Sprint 9,2,2,Bug,3.5,Ian Moore (PM),Done,P3,Developer Experience,0
+AVF-1236,SPR-09,Sprint 9,2,2,Story,3.41,Ian Moore (PM),Done,P3,Billing Modernization,0
+AVF-1237,SPR-09,Sprint 9,4,4,Bug,3.16,Ava Chen,Done,P2,Customer Onboarding,0
+AVF-1238,SPR-09,Sprint 9,2,2,Tech Debt,6.8,Chloe Martin,Done,P2,Developer Experience,0
+AVF-1239,SPR-09,Sprint 9,2,2,Story,4.15,Grace Kim (QA),Done,P1,Analytics Workspace,0
+AVF-1240,SPR-09,Sprint 9,1,1,Story,3.17,Elena Rossi,Done,P2,Customer Onboarding,0
+AVF-1241,SPR-09,Sprint 9,1,1,Story,5.64,Ian Moore (PM),Done,P2,Mobile Foundations,0
+AVF-1242,SPR-09,Sprint 9,1,1,Story,3.06,Chloe Martin,Done,P2,Mobile Foundations,0
+AVF-1243,SPR-10,Sprint 10,3,3,Story,7.81,Chloe Martin,Done,P0,Customer Onboarding,0
+AVF-1244,SPR-10,Sprint 10,2,0,Spike,1.88,Diego Patel,Blocked,P2,Developer Experience,0
+AVF-1245,SPR-10,Sprint 10,2,2,Story,4.21,Finn Walker,Done,P3,Customer Onboarding,0
+AVF-1246,SPR-10,Sprint 10,2,2,Story,5.86,Elena Rossi,Done,P1,Mobile Foundations,0
+AVF-1247,SPR-10,Sprint 10,2,0,Story,3.95,Diego Patel,In Progress,P2,Billing Modernization,0
+AVF-1248,SPR-10,Sprint 10,1,1,Story,4.81,Diego Patel,Done,P2,Analytics Workspace,0
+AVF-1249,SPR-10,Sprint 10,2,2,Story,5.04,Ben Ortiz,Done,P2,Analytics Workspace,0
+AVF-1250,SPR-10,Sprint 10,2,2,Story,0.84,Ava Chen,Done,P3,Billing Modernization,0
+AVF-1251,SPR-10,Sprint 10,2,2,Tech Debt,6.41,Ben Ortiz,Done,P2,Billing Modernization,0
+AVF-1252,SPR-10,Sprint 10,2,2,Tech Debt,6.03,Grace Kim (QA),Done,P1,Platform Reliability,0
+AVF-1253,SPR-10,Sprint 10,1,1,Story,6.19,Harper Lee (Design),Done,P2,Mobile Foundations,0
+AVF-1254,SPR-10,Sprint 10,2,2,Story,5.26,Ben Ortiz,Done,P3,Platform Reliability,0
+AVF-1255,SPR-10,Sprint 10,1,1,Story,4.88,Finn Walker,Done,P3,Mobile Foundations,0
+AVF-1256,SPR-10,Sprint 10,2,2,Story,4.64,Elena Rossi,Done,P2,Mobile Foundations,0
+AVF-1257,SPR-10,Sprint 10,4,4,Story,4.21,Harper Lee (Design),Done,P3,Mobile Foundations,0
+AVF-1258,SPR-10,Sprint 10,2,2,Story,4.81,Grace Kim (QA),Done,P1,Platform Reliability,0
+AVF-1259,SPR-10,Sprint 10,2,2,Story,4.75,Grace Kim (QA),Done,P2,Analytics Workspace,0
+AVF-1260,SPR-10,Sprint 10,2,2,Story,3.45,Harper Lee (Design),Done,P3,Customer Onboarding,0
+AVF-1261,SPR-10,Sprint 10,2,2,Story,4.1,Elena Rossi,Done,P3,Customer Onboarding,0
+AVF-1262,SPR-10,Sprint 10,1,0,Story,2.39,Ian Moore (PM),In Progress,P2,Billing Modernization,0
+AVF-1263,SPR-10,Sprint 10,1,1,Story,5.46,Ian Moore (PM),Done,P2,Platform Reliability,0
+AVF-1264,SPR-10,Sprint 10,1,1,Story,5.46,Grace Kim (QA),Done,P2,Platform Reliability,0
+AVF-1265,SPR-10,Sprint 10,2,2,Story,3.28,Grace Kim (QA),Done,P2,Billing Modernization,0
+AVF-1266,SPR-10,Sprint 10,4,4,Story,5.26,Chloe Martin,Done,P2,Mobile Foundations,0
+AVF-1267,SPR-10,Sprint 10,1,1,Bug,3.49,Ben Ortiz,Done,P2,Platform Reliability,0
+AVF-1268,SPR-10,Sprint 10,2,2,Bug,3.39,Diego Patel,Done,P2,Customer Onboarding,0
+AVF-1269,SPR-10,Sprint 10,1,1,Story,3.67,Ava Chen,Done,P2,Mobile Foundations,0
+AVF-1270,SPR-11,Sprint 11,3,3,Bug,4.18,Finn Walker,Done,P2,Mobile Foundations,0
+AVF-1271,SPR-11,Sprint 11,1,1,Story,4.59,Ian Moore (PM),Done,P1,Analytics Workspace,0
+AVF-1272,SPR-11,Sprint 11,1,1,Story,3.33,Ben Ortiz,Done,P1,Mobile Foundations,0
+AVF-1273,SPR-11,Sprint 11,1,1,Story,5.99,Diego Patel,Done,P1,Customer Onboarding,0
+AVF-1274,SPR-11,Sprint 11,2,2,Story,5.43,Ava Chen,Done,P2,Mobile Foundations,0
+AVF-1275,SPR-11,Sprint 11,1,1,Bug,2.1,Ian Moore (PM),Done,P2,Analytics Workspace,0
+AVF-1276,SPR-11,Sprint 11,1,1,Story,4.95,Finn Walker,Done,P2,Customer Onboarding,0
+AVF-1277,SPR-11,Sprint 11,3,3,Story,2.58,Ben Ortiz,Done,P2,Analytics Workspace,0
+AVF-1278,SPR-11,Sprint 11,3,3,Story,5.37,Finn Walker,Done,P2,Developer Experience,0
+AVF-1279,SPR-11,Sprint 11,1,1,Story,4.41,Ian Moore (PM),Done,P0,Billing Modernization,0
+AVF-1280,SPR-11,Sprint 11,1,1,Story,6.0,Elena Rossi,Done,P0,Customer Onboarding,0
+AVF-1281,SPR-11,Sprint 11,1,0,Story,3.97,Elena Rossi,In Progress,P1,Platform Reliability,0
+AVF-1282,SPR-11,Sprint 11,3,3,Story,3.85,Ian Moore (PM),Done,P2,Developer Experience,0
+AVF-1283,SPR-11,Sprint 11,1,1,Bug,3.37,Elena Rossi,Done,P2,Developer Experience,0
+AVF-1284,SPR-11,Sprint 11,3,3,Bug,1.99,Chloe Martin,Done,P2,Mobile Foundations,0
+AVF-1285,SPR-11,Sprint 11,1,1,Story,8.0,Grace Kim (QA),Done,P0,Billing Modernization,0
+AVF-1286,SPR-11,Sprint 11,2,0,Story,6.22,Ian Moore (PM),In Progress,P2,Billing Modernization,0
+AVF-1287,SPR-11,Sprint 11,1,1,Story,5.28,Elena Rossi,Done,P2,Analytics Workspace,0
+AVF-1288,SPR-11,Sprint 11,1,1,Bug,3.69,Finn Walker,Done,P2,Customer Onboarding,0
+AVF-1289,SPR-11,Sprint 11,5,5,Story,4.29,Ian Moore (PM),Done,P2,Mobile Foundations,0
+AVF-1290,SPR-11,Sprint 11,3,3,Story,5.6,Grace Kim (QA),Done,P1,Developer Experience,0
+AVF-1291,SPR-11,Sprint 11,3,3,Story,2.99,Elena Rossi,Done,P3,Billing Modernization,0
+AVF-1292,SPR-11,Sprint 11,1,1,Story,5.96,Ava Chen,Done,P2,Platform Reliability,0
+AVF-1293,SPR-11,Sprint 11,2,2,Story,5.78,Ben Ortiz,Done,P3,Customer Onboarding,0
+AVF-1294,SPR-11,Sprint 11,1,1,Story,5.7,Ben Ortiz,Done,P2,Analytics Workspace,0
+AVF-1295,SPR-11,Sprint 11,1,1,Story,5.58,Grace Kim (QA),Done,P0,Mobile Foundations,0
+AVF-1296,SPR-11,Sprint 11,3,3,Story,6.04,Diego Patel,Done,P2,Platform Reliability,0
+AVF-1297,SPR-11,Sprint 11,2,2,Story,3.81,Finn Walker,Done,P1,Platform Reliability,0
+AVF-1298,SPR-12,Sprint 12,2,2,Story,5.08,Ava Chen,Done,P2,Billing Modernization,0
+AVF-1299,SPR-12,Sprint 12,3,3,Story,5.45,Grace Kim (QA),Done,P2,Billing Modernization,0
+AVF-1300,SPR-12,Sprint 12,1,0,Spike,3.5,Elena Rossi,In Progress,P2,Developer Experience,0
+AVF-1301,SPR-12,Sprint 12,2,2,Tech Debt,4.65,Chloe Martin,Done,P1,Billing Modernization,0
+AVF-1302,SPR-12,Sprint 12,3,3,Story,3.94,Finn Walker,Done,P1,Customer Onboarding,0
+AVF-1303,SPR-12,Sprint 12,1,1,Tech Debt,7.29,Ian Moore (PM),Done,P3,Billing Modernization,0
+AVF-1304,SPR-12,Sprint 12,2,2,Story,6.61,Elena Rossi,Done,P3,Developer Experience,0
+AVF-1305,SPR-12,Sprint 12,2,2,Bug,2.13,Elena Rossi,Done,P2,Analytics Workspace,0
+AVF-1306,SPR-12,Sprint 12,1,1,Bug,3.73,Diego Patel,Done,P1,Developer Experience,0
+AVF-1307,SPR-12,Sprint 12,2,2,Story,4.69,Grace Kim (QA),Done,P1,Customer Onboarding,0
+AVF-1308,SPR-12,Sprint 12,1,1,Story,3.97,Ian Moore (PM),Done,P2,Billing Modernization,0
+AVF-1309,SPR-12,Sprint 12,2,2,Story,4.4,Finn Walker,Done,P2,Platform Reliability,0
+AVF-1310,SPR-12,Sprint 12,3,3,Story,4.07,Harper Lee (Design),Done,P2,Developer Experience,0
+AVF-1311,SPR-12,Sprint 12,3,2,Story,5.2,Elena Rossi,In Progress,P2,Platform Reliability,0
+AVF-1312,SPR-12,Sprint 12,3,3,Story,5.36,Grace Kim (QA),Done,P2,Developer Experience,0
+AVF-1313,SPR-12,Sprint 12,1,1,Story,4.45,Ben Ortiz,Done,P3,Analytics Workspace,0
+AVF-1314,SPR-12,Sprint 12,1,1,Story,5.12,Grace Kim (QA),Done,P2,Billing Modernization,0
+AVF-1315,SPR-12,Sprint 12,3,3,Story,1.63,Elena Rossi,Done,P1,Billing Modernization,0
+AVF-1316,SPR-12,Sprint 12,1,1,Story,6.19,Chloe Martin,Done,P2,Mobile Foundations,0
+AVF-1317,SPR-12,Sprint 12,1,1,Story,3.06,Elena Rossi,Done,P3,Analytics Workspace,0
+AVF-1318,SPR-12,Sprint 12,1,0,Story,3.8,Ben Ortiz,In Progress,P3,Analytics Workspace,0
+AVF-1319,SPR-12,Sprint 12,5,5,Story,5.88,Harper Lee (Design),Done,P2,Platform Reliability,0
+AVF-1320,SPR-12,Sprint 12,1,0,Bug,0.76,Ava Chen,Blocked,P2,Billing Modernization,0
+AVF-1321,SPR-12,Sprint 12,1,1,Story,3.23,Ben Ortiz,Done,P2,Developer Experience,0
+AVF-1322,SPR-12,Sprint 12,1,1,Spike,4.91,Ben Ortiz,Done,P1,Billing Modernization,0
+AVF-1323,SPR-12,Sprint 12,5,5,Story,4.68,Ben Ortiz,Done,P3,Mobile Foundations,0
