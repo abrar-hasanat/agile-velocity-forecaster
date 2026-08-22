@@ -30,7 +30,7 @@ class MonteCarloReleaseSimulator:
         random_seed: Optional seed for repeatable forecasts.
     """
 
-    _PERCENTILES: tuple[int, ...] = (50, 80, 90, 95)
+    _PERCENTILES: tuple[int, ...] = (50, 80, 90)
 
     def __init__(
         self,

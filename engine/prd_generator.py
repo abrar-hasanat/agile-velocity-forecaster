@@ -143,11 +143,12 @@ class ExecutivePRDSynthesizer:
         forecast_rows = []
         for label, planning_posture in (("p50", "Aggressive / median"), ("p80", "Standard PM commitment"), ("p90", "High-confidence executive SLA")):
             forecast_rows.append(
-                f"| {label.upper()} — {planning_posture} | {percentile_sprints[label]} | "
-                f"{confidence.get(label, 'Not available')} | {dates.get(label, 'Not available')} |"
+                f"* **{label.upper()} ({planning_posture}):** {percentile_sprints[label]} sprints; "
+                f"simulated confidence {confidence.get(label, 'Not available')}; "
+                f"calendar milestone {dates.get(label, 'Not available')}."
             )
-        roadmap_markdown = "\n".join(roadmap) or "| No capacity-qualified features | — | — | — |"
-        risks_markdown = "\n".join(risk_rows) or "| No active empirical anomalies | Continue weekly control-chart review | Monitor | Maintain current operating cadence |"
+        roadmap_markdown = "\n".join(roadmap) or "* No capacity-qualified features."
+        risks_markdown = "\n".join(risk_rows) or "* **No active empirical anomalies:** continue weekly control-chart review."
 
         return f"""# Product Requirement Document & Release Strategy: {product_name}
 
@@ -157,24 +158,18 @@ class ExecutivePRDSynthesizer:
 
 ## 2. Probabilistic Monte Carlo Delivery Forecast
 
-| Confidence milestone | Sprints required | Simulated completion confidence | Calendar completion milestone |
-| --- | ---: | ---: | --- |
 {chr(10).join(forecast_rows)}
 
 Planning position: use P80 as the operating commitment; reserve P90 for contractual, board, or externally committed dates. Escalate immediately if the target milestone precedes the P80 calendar forecast.
 
 ## 3. Prioritized Feature Roadmap (RICE Framework)
 
-The following features are within the ranked sprint-capacity cutoff. **Quick Wins / High ROI** should be protected first; **Strategic Bets** should proceed only with explicit milestone and dependency ownership.
+The following features are within the ranked sprint-capacity cutoff. **Quick Wins / High ROI** should be protected first; **Strategic Bets** need explicit milestone and dependency ownership.
 
-| Rank | Feature | RICE score | Strategic quadrant | Effort (points) |
-| ---: | --- | ---: | --- | ---: |
 {roadmap_markdown}
 
 ## 4. Empirical Agile Risk Register & DMAIC Mitigation Matrix
 
-| Delivery risk | Likely root cause | Severity | DMAIC / Lean-Agile counter-measure |
-| --- | --- | --- | --- |
 {risks_markdown}
 
 **Governance cadence:** review velocity, delivery confidence, scope changes, quality ratio, and cycle-time outliers at every sprint review. Re-baseline the forecast after material scope change or two consecutive reliability breaches.
@@ -193,7 +188,7 @@ The following features are within the ranked sprint-capacity cutoff. **Quick Win
         for index, row in roadmap.iterrows():
             rank = row.get("priority_rank", index + 1)
             rows.append(
-                "| {rank} | {feature} | {score} | {quadrant} | {effort} |".format(
+                "* **Rank {rank}:** {feature}. RICE score: {score}. Quadrant: {quadrant}. Effort: {effort} points.".format(
                     rank=self._markdown_cell(rank),
                     feature=self._markdown_cell(f"{row['feature_id']}: {row['title']}"),
                     score=self._format_number(row["rice_score"]),
@@ -222,8 +217,8 @@ The following features are within the ranked sprint-capacity cutoff. **Quick Win
             context = str(flag.get("message", ""))
             risk = f"{risk_type}: {context}" if context else risk_type
             rows.append(
-                f"| {self._markdown_cell(risk)} | {self._markdown_cell(cause)} | "
-                f"{self._markdown_cell(severity)} | {self._markdown_cell(mitigation)} |"
+                f"* **{self._markdown_cell(risk)}** Severity: {self._markdown_cell(severity)}. "
+                f"Cause: {self._markdown_cell(cause)}. Mitigation: {self._markdown_cell(mitigation)}"
             )
         return rows
 

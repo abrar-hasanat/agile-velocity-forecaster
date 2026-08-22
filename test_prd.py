@@ -26,7 +26,9 @@ def main() -> None:
     velocity_metrics["focus_factor"] = velocity_engine.calculate_focus_factor()
     velocity_metrics.update({f"cycle_time_{key}": value for key, value in velocity_engine.calculate_cycle_time_distribution().items()})
 
-    forecast = MonteCarloReleaseSimulator(velocity_engine, remaining_backlog=180, scope_creep_buffer=0.15)
+    forecast = MonteCarloReleaseSimulator(
+        velocity_engine, remaining_backlog=180, scope_creep_buffer=0.15, trials=10_000
+    )
     rice_engine = RICEPrioritizationEngine(pd.DataFrame(SAMPLE_BACKLOG), available_sprint_capacity=45)
     synthesizer = ExecutivePRDSynthesizer()
     prd = synthesizer.generate_executive_prd(

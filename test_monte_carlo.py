@@ -33,8 +33,7 @@ def main() -> None:
     print(tabulate(
         [["P50 (Aggressive)", milestones["p50"], dates["p50"]],
          ["P80 (Standard)", milestones["p80"], dates["p80"]],
-         ["P90 (High Confidence)", milestones["p90"], dates["p90"]],
-         ["P95 (Defensive)", milestones["p95"], dates["p95"]]],
+         ["P90 (High Confidence)", milestones["p90"], dates["p90"]]],
         headers=["Confidence Target", "Sprints Required", "Projected Completion"],
         tablefmt="github",
     ))

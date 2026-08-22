@@ -113,7 +113,7 @@ class SprintVelocityEngine:
             if start is not None and (not is_low or index == len(under_delivery) - 1):
                 end = index if is_low else index - 1
                 if end - start + 1 >= 2:
-                    alerts.append({"type": "Chronic Under-Delivery", "sprint": f"{summary.iloc[start]['sprint_name']}–{summary.iloc[end]['sprint_name']}", "severity": "Critical", "message": "Commitment reliability was below 75% for two or more consecutive sprints."})
+                    alerts.append({"type": "Chronic Under-Delivery", "sprint": f"{summary.iloc[start]['sprint_name']} to {summary.iloc[end]['sprint_name']}", "severity": "Critical", "message": "Commitment reliability was below 75% for two or more consecutive sprints."})
                 start = None
         for row in summary.itertuples(index=False):
             bug_share = (self.data.loc[(self.data["sprint_id"] == row.sprint_id) & (self.data["issue_type"] == "Bug"), "story_points_completed"].sum() / row.completed_points) if row.completed_points else 0
