@@ -62,7 +62,7 @@ def _interactive_arguments(parser: argparse.ArgumentParser) -> argparse.Namespac
     try:
         choice = input("Select an option [1-3]: ").strip()
     except EOFError:
-        print("No interactive input received. Re-run with --help for non-interactive options.", file=sys.stderr)
+        print("No interactive input received. Re-run with -h for non-interactive options.", file=sys.stderr)
         return None
 
     args = parser.parse_args([])
