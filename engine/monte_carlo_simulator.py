@@ -54,8 +54,8 @@ class MonteCarloReleaseSimulator:
             raise ValueError("sprint_length_days must be a positive integer.")
 
         velocities = velocity_engine.calculate_sprint_summary()["completed_points"].to_numpy(dtype=float)
-        self.historical_velocities = velocities[np.isfinite(velocities) & (velocities > 0)]
-        if self.historical_velocities.size == 0:
+        self.historical_velocities = velocities[np.isfinite(velocities) & (velocities >= 0)]
+        if self.historical_velocities.size == 0 or not (self.historical_velocities > 0).any():
             raise ValueError("Historical data must include at least one sprint with completed points.")
 
         self.remaining_backlog = float(remaining_backlog)
